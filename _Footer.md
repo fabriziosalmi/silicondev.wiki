@@ -1,0 +1,1 @@
+SiliconDev · [Download](https://github.com/fabriziosalmi/silicondev/releases/latest) · [Documentation](https://fabriziosalmi.github.io/silicondev/) · [Issues](https://github.com/fabriziosalmi/silicondev/issues) · macOS on Apple Silicon only · MIT
